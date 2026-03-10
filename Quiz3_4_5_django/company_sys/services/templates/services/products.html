@@ -1,0 +1,60 @@
+{% extends 'services/base.html' %}
+{% load static %}
+
+{% block title %}รายการภาพยนตร์ - Movie Catalog{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Movie Catalog</h2>
+        <p class="text-muted">เลือกชมรายการภาพยนตร์ยอดนิยมประจำสัปดาห์</p>
+    </div>
+
+    <div class="row g-4 gallery">
+        <div class="col-6 col-md-4 col-lg-3">
+            <div class="img-container">
+                <img src="{% static 'movie-images/small/s_1.jpg' %}" alt="1" >
+            </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+            <div class="img-container">
+                <img src="{% static 'movie-images/small/s_2.jpg' %}" alt="2">
+            </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+            <div class="img-container">
+                <img src="{% static 'movie-images/small/s_3.jpg' %}" alt="3">
+            </div>
+        </div>
+                <div class="col-6 col-md-4 col-lg-3">
+            <div class="img-container">
+                <img src="{% static 'movie-images/small/s_4.jpg' %}" alt="4">
+            </div>
+        </div>
+                <div class="col-6 col-md-4 col-lg-3">
+            <div class="img-container">
+                <img src="{% static 'movie-images/small/s_5.jpg' %}" alt="5">
+            </div>
+        </div>
+                <div class="col-6 col-md-4 col-lg-3">
+            <div class="img-container">
+                <img src="{% static 'movie-images/small/s_6.jpg' %}" alt="6">
+            </div>
+        </div>
+                <div class="col-6 col-md-4 col-lg-3">
+            <div class="img-container">
+                <img src="{% static 'movie-images/small/s_7.jpg' %}" alt="7">
+            </div>
+        </div>
+                <div class="col-6 col-md-4 col-lg-3">
+            <div class="img-container">
+                <img src="{% static 'movie-images/small/s_8.jpg' %}" alt="8">
+            </div>
+        </div>
+        </div>
+</div>
+
+<div class="modal-overlay">
+    <img src="" alt="" class="full-image">
+</div>
+{% endblock %}

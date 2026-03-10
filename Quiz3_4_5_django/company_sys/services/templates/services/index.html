@@ -1,0 +1,16 @@
+{% extends 'services/base.html' %}
+{% load static %}
+
+{% block title %}หน้าแรก - Movie Promo System{% endblock %}
+
+{% block content %}
+<div class="container text-center py-5">
+    <div class="jumbotron bg-light p-5 rounded-lg shadow-sm">
+        <h1 class="display-4 fw-bold">ยินดีต้อนรับสู่โลกแห่งภาพยนตร์</h1>
+        <p class="lead">สัมผัสประสบการณ์การโปรโมตหนังที่ดึงดูดและสร้างความประทับใจ</p>
+        <hr class="my-4">
+        <p>เราพร้อมนำเสนอผลงานคุณภาพผ่านระบบ Catalog ที่ทันสมัย</p>
+        <a class="btn btn-warning btn-lg fw-bold" href="{% url 'products' %}" role="button">ดูรายการหนังทั้งหมด</a>
+    </div>
+</div>
+{% endblock %}

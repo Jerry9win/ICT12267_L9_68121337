@@ -1,0 +1,54 @@
+{% extends 'services/base.html' %}
+{% load static %}
+
+{% block title %}ส่งข้อเสนอแนะ - Feedback System{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-7">
+            <div class="card shadow-sm border-0">
+                <div class="card-header bg-dark text-white text-center py-3">
+                    <h4 class="mb-0">ข้อเสนอแนะเพื่อการวิเคราะห์ข้อมูล</h4>
+                </div>
+                <div class="card-body p-4">
+                    <form id="feedbackForm">
+                        <div class="mb-3">
+                            <label for="customerName" class="form-label fw-bold">ชื่อ-นามสกุล</label>
+                            <input type="text" class="form-control" id="customerName" placeholder="กรุณาระบุชื่อของคุณ" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="message" class="form-label fw-bold">ข้อความร้องเรียนหรือข้อเสนอแนะ</label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="พิมพ์ข้อความที่นี่..." maxlength="200"></textarea>
+                            
+                            <div class="text-end mt-2">
+                                <span id="charCount" class="badge bg-secondary">0</span> 
+                                <span class="text-muted">/ 200 ตัวอักษร</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-warning w-100 fw-bold py-2">บันทึกข้อมูลข้อเสนอแนะ</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const messageInput = document.getElementById('message');
+    const charCountDisplay = document.getElementById('charCount');
+
+    messageInput.addEventListener('input', function() {
+        const currentLength = messageInput.value.length;
+        charCountDisplay.textContent = currentLength;
+
+        if (currentLength >= 180) {
+            charCountDisplay.classList.replace('bg-secondary', 'bg-danger');
+        } else {
+            charCountDisplay.classList.replace('bg-danger', 'bg-secondary');
+        }
+    });
+</script>
+{% endblock %}
